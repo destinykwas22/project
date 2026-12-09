@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unlock Your Surprise</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./javascript/script.js" defer></script>
+</head>
+
+<body class="unlock-page">
+
+    <div class="background-effects">
+        <div class="golden-glow"></div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <main class="unlock-container">
+
+        <div class="unlock-symbol">✦</div>
+
+        <p class="unlock-eyebrow">WELCOME TO YOUR BIRTHDAY ROOM !</p>
+
+        <h1>
+            Before You<br>
+            <span>Enter...</span>
+        </h1>
+
+        <p class="unlock-description">
+            I want you to know that every special experience deserves a special key.
+            Kindly enter your birthday date to unlock what awaits you.
+        </p>
+
+        <form id="unlockForm">
+
+            <label for="birthdayCode">YOUR BIRTHDAY CODE</label>
+
+            <input
+                type="password"
+                id="birthdayCode"
+                placeholder="DDMMYYYY"
+                maxlength="8"
+                inputmode="numeric"
+                autocomplete="off"
+                required
+            >
+
+            <p class="unlock-hint">Enter your date of birth (DDMMYYYY)</p>
+
+            <p id="unlockError" class="unlock-error"></p>
+
+            <button type="submit" class="unlock-button">
+                Grant me access into my birthday room <span>→</span>
+            </button>
+
+        </form>
+
+        <p class="unlock-footer">
+            A special celebration awaits you.
+        </p>
+
+    </main>
+
+</body>
+</html>
